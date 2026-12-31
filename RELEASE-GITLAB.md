@@ -12,8 +12,8 @@
 
 ## 容器镜像
 
-- ghcr.io/uniseem/mmwx-agent（linux/amd64）。可用 IMAGE_OVERRIDE_AGENT 指定有权限的目标。
-- ghcr.io/uniseem/mmwx-controller（linux/amd64）。可用 IMAGE_OVERRIDE_CONTROLLER 指定有权限的目标。
+- ghcr.io/fengyuchen1314/mmwx-agent（linux/amd64）。可用 IMAGE_OVERRIDE_AGENT 指定有权限的目标。
+- ghcr.io/fengyuchen1314/mmwx-controller（linux/amd64）。可用 IMAGE_OVERRIDE_CONTROLLER 指定有权限的目标。
 
 ## 构建条件
 

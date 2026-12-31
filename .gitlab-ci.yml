@@ -63,7 +63,7 @@ image-agent:
     docker context use builder
     docker buildx create builder --name release --driver docker-container --use
     docker buildx inspect --bootstrap
-    image="${IMAGE_OVERRIDE_AGENT:-ghcr.io/uniseem/mmwx-agent}"
+    image="${IMAGE_OVERRIDE_AGENT:-ghcr.io/fengyuchen1314/mmwx-agent}"
     mkdir -p images
     if [ "${PUSH_IMAGES:-0}" = 1 ]; then
       : "${GHCR_USER:?set a protected registry user}" "${GHCR_TOKEN:?set a protected registry token}"
@@ -119,7 +119,7 @@ image-controller:
     docker context use builder
     docker buildx create builder --name release --driver docker-container --use
     docker buildx inspect --bootstrap
-    image="${IMAGE_OVERRIDE_CONTROLLER:-ghcr.io/uniseem/mmwx-controller}"
+    image="${IMAGE_OVERRIDE_CONTROLLER:-ghcr.io/fengyuchen1314/mmwx-controller}"
     mkdir -p images
     if [ "${PUSH_IMAGES:-0}" = 1 ]; then
       : "${GHCR_USER:?set a protected registry user}" "${GHCR_TOKEN:?set a protected registry token}"
